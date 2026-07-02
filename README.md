@@ -3,7 +3,7 @@ Health Dashboard UI
 A modern and responsive Health Monitoring Dashboard built using HTML, CSS, and JavaScript. This project presents key health metrics in a visually appealing grid-based layout, simulating a real-world fitness tracking application.
 
 🚀 Live Demo
-https://your-username.github.io/health-dashboard/
+ https://saranyadevimurugavel.github.io/Health-dashboard/
 
 📌 Project Overview
 
